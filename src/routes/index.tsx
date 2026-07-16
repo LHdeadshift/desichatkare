@@ -377,11 +377,12 @@ function Home() {
             <div className="mt-10 rounded-3xl border-2 border-primary bg-background p-8 text-center shadow-[var(--shadow-fun)]">
               <div className="text-5xl">🎉</div>
               <h3 className="mt-3 font-display text-3xl font-extrabold">Table Requested!</h3>
-              <p className="mt-2 text-ink/70">We've received your reservation. To confirm instantly, please dial:</p>
-              <a href={`tel:${PHONE}`} className="mt-6 inline-block rounded-full bg-primary px-8 py-4 font-display text-2xl font-extrabold text-primary-foreground shadow-[var(--shadow-fun)]">
-                📞 {PHONE_DISPLAY}
+              <p className="mt-2 text-ink/70">We've received your reservation. To confirm instantly, please reach us on Instagram:</p>
+              <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-3 rounded-full bg-primary px-8 py-4 font-display text-xl font-extrabold text-primary-foreground shadow-[var(--shadow-fun)]">
+                <img src={LOGO} alt="Desi Chatkare" className="h-10 w-10 rounded-full object-cover" />
+                📸 {INSTAGRAM_HANDLE}
               </a>
-              <p className="mt-4 text-sm text-muted-foreground">Or WhatsApp us — we reply in minutes.</p>
+              <p className="mt-4 text-sm text-muted-foreground">We reply in minutes on Instagram DMs.</p>
             </div>
           ) : (
             <form onSubmit={onReserve} className="mt-10 grid gap-4 rounded-3xl bg-background p-6 shadow-[var(--shadow-card)] md:p-8">
@@ -414,10 +415,11 @@ function Home() {
                 Reserve Your Table
               </button>
               <p className="text-center text-sm text-muted-foreground">
-                Prefer to call? Dial <a href={`tel:${PHONE}`} className="font-bold text-primary">{PHONE_DISPLAY}</a>
+                Prefer to DM? Reach us on <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="font-bold text-primary">{INSTAGRAM_HANDLE}</a>
               </p>
             </form>
           )}
+
         </div>
       </section>
 
