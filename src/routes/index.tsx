@@ -122,19 +122,20 @@ function Home() {
       <header className="sticky top-0 z-50 border-b border-border/60 bg-background/85 backdrop-blur-lg">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-8">
           <a href="#home" className="flex items-center gap-2">
-            <span className="grid h-10 w-10 place-items-center rounded-full bg-primary text-2xl shadow-[var(--shadow-fun)]">🥟</span>
-            <span className="font-display text-xl font-extrabold tracking-tight">Momo Magic</span>
+            <img src={LOGO} alt="Desi Chatkare logo" className="h-12 w-12 rounded-full object-cover shadow-[var(--shadow-fun)]" />
+            <span className="font-display text-xl font-extrabold tracking-tight">Desi Chatkare</span>
           </a>
           <nav className="hidden gap-7 md:flex">
             {NAV.map(([label, href]) => (
               <a key={href} href={href} className="text-sm font-medium text-ink/70 transition hover:text-primary">{label}</a>
             ))}
           </nav>
-          <a href={`tel:${PHONE}`} className="rounded-full bg-primary px-4 py-2 text-xs font-bold text-primary-foreground shadow-[var(--shadow-fun)] transition hover:scale-105 md:text-sm">
-            📞 Call Now
+          <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="rounded-full bg-primary px-4 py-2 text-xs font-bold text-primary-foreground shadow-[var(--shadow-fun)] transition hover:scale-105 md:text-sm">
+            📸 Follow on Instagram
           </a>
         </div>
       </header>
+
 
       {/* HERO */}
       <section className="relative overflow-hidden">
