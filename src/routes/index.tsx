@@ -14,9 +14,9 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-const PHONE = "18004122910";
-const PHONE_DISPLAY = "1800-4122-910";
-const WA = "918004122910";
+const PHONE = "180041229810";
+const PHONE_DISPLAY = "1800-4122-9810";
+const WA = "91180041229810";
 const ADDRESS = "Shop 16, Panchsheel Greens Mart, Sector 16B, Greater Noida West (near Ek Murti)";
 const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ADDRESS)}`;
 
