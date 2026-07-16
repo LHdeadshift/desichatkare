@@ -9,16 +9,18 @@ import pasta from "@/assets/pasta.jpg";
 import roll from "@/assets/roll.jpg";
 import interior from "@/assets/interior.jpg";
 import chef from "@/assets/chef.jpg";
+import logoAsset from "@/assets/desi-chatkare-logo.png.asset.json";
 
 export const Route = createFileRoute("/")({
   component: Home,
 });
 
-const PHONE = "180041229810";
-const PHONE_DISPLAY = "1800-4122-9810";
-const WA = "91180041229810";
+const LOGO = logoAsset.url;
+const INSTAGRAM = "https://www.instagram.com/desee_chatkare/";
+const INSTAGRAM_HANDLE = "@desee_chatkare";
 const ADDRESS = "Shop 16, Panchsheel Greens Mart, Sector 16B, Greater Noida West (near Ek Murti)";
 const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ADDRESS)}`;
+
 
 const NAV = [
   ["Home", "#home"],
