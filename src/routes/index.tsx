@@ -297,7 +297,7 @@ function Home() {
             <span className="eyebrow">Meet The Chef</span>
             <h2 className="mt-4 font-display text-4xl font-extrabold md:text-5xl">The hands behind <span className="text-primary">every plate.</span></h2>
             <p className="mt-5 text-lg text-ink/70">
-              Chef Rajeev learned his craft in the bustling kitchens of 5-star hotels across Delhi NCR before bringing his passion for Indo-Chinese street food to Momo Magic. His obsession with fresh ingredients and bold flavours shows up on every plate.
+              Chef Rajeev learned his craft in the bustling kitchens of 5-star hotels across Delhi NCR before bringing his passion for Indo-Chinese street food to Desi Chatkare. His obsession with fresh ingredients and bold flavours shows up on every plate.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <div className="rounded-2xl bg-secondary px-5 py-3">
