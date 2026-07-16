@@ -472,7 +472,7 @@ function Home() {
               </div>
               <div className="overflow-hidden rounded-2xl">
                 <iframe
-                  title="Momo Magic map"
+                  title="Desi Chatkare map"
                   src={`https://maps.google.com/maps?q=${encodeURIComponent(ADDRESS)}&t=&z=16&ie=UTF8&iwloc=&output=embed`}
                   className="h-[300px] w-full border-0"
                   loading="lazy"
@@ -488,15 +488,14 @@ function Home() {
         <div className="mx-auto grid max-w-7xl gap-8 px-4 py-14 md:grid-cols-4 md:px-8">
           <div>
             <div className="flex items-center gap-2">
-              <span className="grid h-10 w-10 place-items-center rounded-full bg-secondary text-2xl">🥟</span>
-              <span className="font-display text-xl font-extrabold">Momo Magic</span>
+              <img src={LOGO} alt="Desi Chatkare" className="h-10 w-10 rounded-full object-cover" />
+              <span className="font-display text-xl font-extrabold">Desi Chatkare</span>
             </div>
             <p className="mt-3 text-sm opacity-80">Where every bite feels like a festival.</p>
             <div className="mt-4 flex gap-2 text-lg">
-              <a href="#" aria-label="Instagram" className="grid h-9 w-9 place-items-center rounded-full bg-white/15 hover:bg-white/25">📸</a>
-              <a href="#" aria-label="Facebook" className="grid h-9 w-9 place-items-center rounded-full bg-white/15 hover:bg-white/25">👍</a>
-              <a href={`https://wa.me/${WA}`} aria-label="WhatsApp" className="grid h-9 w-9 place-items-center rounded-full bg-white/15 hover:bg-white/25">💬</a>
+              <a href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Instagram" className="grid h-9 w-9 place-items-center rounded-full bg-white/15 hover:bg-white/25">📸</a>
             </div>
+            <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="mt-3 inline-block text-sm font-semibold opacity-90 hover:opacity-100 hover:underline">{INSTAGRAM_HANDLE}</a>
           </div>
           <div>
             <h4 className="font-display text-lg font-bold">Quick Links</h4>
@@ -511,16 +510,17 @@ function Home() {
           <div>
             <h4 className="font-display text-lg font-bold">Contact</h4>
             <p className="mt-3 text-sm opacity-90">{ADDRESS}</p>
-            <p className="mt-2 text-sm opacity-90">📞 {PHONE_DISPLAY}</p>
+            <p className="mt-2 text-sm opacity-90">📸 <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="hover:underline">{INSTAGRAM_HANDLE}</a></p>
           </div>
         </div>
         <div className="border-t border-white/20 py-4 text-center text-xs opacity-80">
-          © {new Date().getFullYear()} Momo Magic. All rights reserved.
+          © {new Date().getFullYear()} Desi Chatkare. All rights reserved.
         </div>
       </footer>
 
-      {/* Persistent mobile call button */}
-      <a href={`tel:${PHONE}`} className="fixed bottom-5 right-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-primary text-2xl text-primary-foreground shadow-[var(--shadow-fun)] md:hidden">📞</a>
+      {/* Persistent mobile Instagram button */}
+      <a href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Instagram" className="fixed bottom-5 right-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-primary text-2xl text-primary-foreground shadow-[var(--shadow-fun)] md:hidden">📸</a>
+
     </div>
   );
 }
