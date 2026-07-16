@@ -139,15 +139,17 @@ function Home() {
 
       {/* HERO */}
       <section className="relative overflow-hidden">
-        <img src={hero} alt="Momo Magic signature platter" width={1024} height={1024} className="absolute inset-0 h-full w-full object-cover opacity-90" />
+        <img src={hero} alt="Desi Chatkare signature platter" width={1024} height={1024} className="absolute inset-0 h-full w-full object-cover opacity-90" />
         <div className="absolute inset-0 bg-gradient-to-b from-secondary/70 via-secondary/40 to-background" />
         <div className="relative mx-auto max-w-7xl px-4 pt-20 pb-32 md:px-8 md:pt-28 md:pb-40">
           <div className="max-w-2xl rounded-3xl bg-background/70 p-6 backdrop-blur-md md:p-10">
-            <span className="eyebrow">Greater Noida West · Since 2019</span>
+            <img src={LOGO} alt="Desi Chatkare" className="mb-5 h-28 w-28 rounded-2xl object-cover shadow-[var(--shadow-fun)] md:h-36 md:w-36" />
+            <span className="eyebrow">Greater Noida West · A Taste Journey</span>
             <h1 className="mt-4 font-display text-5xl font-extrabold leading-[1.05] md:text-7xl">
-              Momo <span className="text-primary">Magic</span>
+              Desi <span className="text-primary">Chatkare</span>
             </h1>
             <p className="mt-3 text-lg font-medium text-ink/80 md:text-xl">Where every bite feels like a festival.</p>
+
             <p className="mt-4 text-base text-ink/70">
               Hand-folded momos, sizzling chilli paneer, kathi rolls and desi burgers — freshly prepared with love in the heart of Sector 16B. Come for the food, stay for the warmth.
             </p>
