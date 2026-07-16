@@ -80,8 +80,9 @@ const WHY = [
   ["⚡", "Fast Service", "Hot food at your table in minutes."],
   ["😊", "Friendly Staff", "Warm smiles with every order."],
   ["🌿", "Quality Ingredients", "Handpicked veggies, real paneer, pure ghee."],
-  ["❤️", "Made With Love", "The Momo Magic promise — every single day."],
+  ["❤️", "Made With Love", "The Desi Chatkare promise — every single day."],
 ];
+
 
 const TESTIMONIALS = [
   { q: "The Paneer Tandoori Momos are next-level. My kids beg to come here every weekend!", n: "Anjali S.", src: "Google Review" },
