@@ -183,7 +183,7 @@ function Home() {
       <section id="about" className="section-pad bg-background">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 md:grid-cols-2 md:px-8">
           <div className="relative">
-            <img src={interior} alt="Momo Magic interior" width={1024} height={1024} loading="lazy" className="w-full rounded-3xl object-cover shadow-[var(--shadow-card)]" />
+            <img src={interior} alt="Desi Chatkare interior" width={1024} height={1024} loading="lazy" className="w-full rounded-3xl object-cover shadow-[var(--shadow-card)]" />
             <div className="absolute -bottom-6 -right-2 rounded-2xl bg-primary px-5 py-3 text-primary-foreground shadow-[var(--shadow-fun)] md:-right-6">
               <div className="text-xs uppercase tracking-widest opacity-80">Owner</div>
               <div className="font-display text-2xl font-extrabold">15+ Years</div>
@@ -195,7 +195,8 @@ function Home() {
               A neighbourhood favourite for <span className="text-primary">chatpata cravings.</span>
             </h2>
             <p className="mt-5 text-lg text-ink/70">
-              Momo Magic started as a small family kitchen with one belief — great food should feel like home. Today, we serve steaming momos, sizzling Indo-Chinese classics and street-style rolls to hundreds of happy families every week.
+              Desi Chatkare started as a small family kitchen with one belief — great food should feel like home. Today, we serve steaming momos, sizzling Indo-Chinese classics and street-style rolls to hundreds of happy families every week.
+
             </p>
             <p className="mt-3 text-lg text-ink/70">
               Every dish is cooked fresh to order in our open kitchen, using real paneer, farm-fresh veggies and our signature masalas — never anything pre-made.
