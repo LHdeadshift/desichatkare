@@ -435,21 +435,21 @@ function Home() {
               <h3 className="font-display text-2xl font-bold">📍 Address</h3>
               <p className="mt-2 text-ink/80">{ADDRESS}</p>
 
-              <h3 className="mt-6 font-display text-2xl font-bold">📞 Phone</h3>
-              <p className="mt-2 text-ink/80">{PHONE_DISPLAY}</p>
+              <h3 className="mt-6 font-display text-2xl font-bold">📸 Instagram</h3>
+              <p className="mt-2 text-ink/80"><a href={INSTAGRAM} target="_blank" rel="noreferrer" className="font-bold text-primary hover:underline">{INSTAGRAM_HANDLE}</a></p>
 
               <h3 className="mt-6 font-display text-2xl font-bold">🕚 Opening Hours</h3>
               <p className="mt-2 text-ink/80">Monday – Sunday · 12:00 PM to 11:00 PM</p>
 
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href={`tel:${PHONE}`} className="rounded-full bg-primary px-5 py-3 text-sm font-bold text-primary-foreground shadow-[var(--shadow-fun)]">📞 Call Now</a>
+                <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="rounded-full bg-primary px-5 py-3 text-sm font-bold text-primary-foreground shadow-[var(--shadow-fun)]">📸 Follow on Instagram</a>
                 <a href={MAPS_URL} target="_blank" rel="noreferrer" className="rounded-full border-2 border-ink px-5 py-3 text-sm font-bold text-ink transition hover:bg-ink hover:text-background">🧭 Directions</a>
-                <a href={`https://wa.me/${WA}`} target="_blank" rel="noreferrer" className="rounded-full bg-[oklch(0.7_0.17_150)] px-5 py-3 text-sm font-bold text-white shadow-[var(--shadow-card)]">💬 WhatsApp</a>
               </div>
             </div>
             <div className="overflow-hidden rounded-3xl shadow-[var(--shadow-card)]">
               <iframe
-                title="Momo Magic location"
+                title="Desi Chatkare location"
+
                 src={`https://maps.google.com/maps?q=${encodeURIComponent(ADDRESS)}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
                 className="h-full min-h-[380px] w-full border-0"
                 loading="lazy"
