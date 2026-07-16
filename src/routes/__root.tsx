@@ -77,11 +77,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Momo Magic · Momos, Chilli Paneer & Burgers in Greater Noida West" },
-      { name: "description", content: "Family-friendly Indo-Chinese restaurant at Panchsheel Greens Mart, Sector 16B, Greater Noida West. Momos, chilli paneer, rolls, pasta and burgers freshly prepared." },
-      { name: "author", content: "Momo Magic" },
-      { property: "og:title", content: "Momo Magic · Greater Noida West" },
+      { title: "Desi Chatkare · Momos, Chilli Paneer & Burgers in Greater Noida West" },
+      { name: "description", content: "Family-friendly Indo-Chinese restaurant at Panchsheel Greens Mart, Sector 16B, Greater Noida West. Momos, chilli paneer, rolls, pasta and burgers freshly prepared. Follow @desee_chatkare on Instagram." },
+      { name: "author", content: "Desi Chatkare" },
+      { property: "og:title", content: "Desi Chatkare · Greater Noida West" },
       { property: "og:description", content: "Momos, chilli paneer, rolls, pasta and burgers freshly prepared. Reserve your table today." },
+
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },

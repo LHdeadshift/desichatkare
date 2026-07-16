@@ -9,16 +9,18 @@ import pasta from "@/assets/pasta.jpg";
 import roll from "@/assets/roll.jpg";
 import interior from "@/assets/interior.jpg";
 import chef from "@/assets/chef.jpg";
+import logoAsset from "@/assets/desi-chatkare-logo.png.asset.json";
 
 export const Route = createFileRoute("/")({
   component: Home,
 });
 
-const PHONE = "180041229810";
-const PHONE_DISPLAY = "1800-4122-9810";
-const WA = "91180041229810";
+const LOGO = logoAsset.url;
+const INSTAGRAM = "https://www.instagram.com/desee_chatkare/";
+const INSTAGRAM_HANDLE = "@desee_chatkare";
 const ADDRESS = "Shop 16, Panchsheel Greens Mart, Sector 16B, Greater Noida West (near Ek Murti)";
 const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ADDRESS)}`;
+
 
 const NAV = [
   ["Home", "#home"],
@@ -78,8 +80,9 @@ const WHY = [
   ["⚡", "Fast Service", "Hot food at your table in minutes."],
   ["😊", "Friendly Staff", "Warm smiles with every order."],
   ["🌿", "Quality Ingredients", "Handpicked veggies, real paneer, pure ghee."],
-  ["❤️", "Made With Love", "The Momo Magic promise — every single day."],
+  ["❤️", "Made With Love", "The Desi Chatkare promise — every single day."],
 ];
+
 
 const TESTIMONIALS = [
   { q: "The Paneer Tandoori Momos are next-level. My kids beg to come here every weekend!", n: "Anjali S.", src: "Google Review" },
@@ -119,31 +122,34 @@ function Home() {
       <header className="sticky top-0 z-50 border-b border-border/60 bg-background/85 backdrop-blur-lg">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-8">
           <a href="#home" className="flex items-center gap-2">
-            <span className="grid h-10 w-10 place-items-center rounded-full bg-primary text-2xl shadow-[var(--shadow-fun)]">🥟</span>
-            <span className="font-display text-xl font-extrabold tracking-tight">Momo Magic</span>
+            <img src={LOGO} alt="Desi Chatkare logo" className="h-12 w-12 rounded-full object-cover shadow-[var(--shadow-fun)]" />
+            <span className="font-display text-xl font-extrabold tracking-tight">Desi Chatkare</span>
           </a>
           <nav className="hidden gap-7 md:flex">
             {NAV.map(([label, href]) => (
               <a key={href} href={href} className="text-sm font-medium text-ink/70 transition hover:text-primary">{label}</a>
             ))}
           </nav>
-          <a href={`tel:${PHONE}`} className="rounded-full bg-primary px-4 py-2 text-xs font-bold text-primary-foreground shadow-[var(--shadow-fun)] transition hover:scale-105 md:text-sm">
-            📞 Call Now
+          <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="rounded-full bg-primary px-4 py-2 text-xs font-bold text-primary-foreground shadow-[var(--shadow-fun)] transition hover:scale-105 md:text-sm">
+            📸 Follow on Instagram
           </a>
         </div>
       </header>
 
+
       {/* HERO */}
       <section className="relative overflow-hidden">
-        <img src={hero} alt="Momo Magic signature platter" width={1024} height={1024} className="absolute inset-0 h-full w-full object-cover opacity-90" />
+        <img src={hero} alt="Desi Chatkare signature platter" width={1024} height={1024} className="absolute inset-0 h-full w-full object-cover opacity-90" />
         <div className="absolute inset-0 bg-gradient-to-b from-secondary/70 via-secondary/40 to-background" />
         <div className="relative mx-auto max-w-7xl px-4 pt-20 pb-32 md:px-8 md:pt-28 md:pb-40">
           <div className="max-w-2xl rounded-3xl bg-background/70 p-6 backdrop-blur-md md:p-10">
-            <span className="eyebrow">Greater Noida West · Since 2019</span>
+            <img src={LOGO} alt="Desi Chatkare" className="mb-5 h-28 w-28 rounded-2xl object-cover shadow-[var(--shadow-fun)] md:h-36 md:w-36" />
+            <span className="eyebrow">Greater Noida West · A Taste Journey</span>
             <h1 className="mt-4 font-display text-5xl font-extrabold leading-[1.05] md:text-7xl">
-              Momo <span className="text-primary">Magic</span>
+              Desi <span className="text-primary">Chatkare</span>
             </h1>
             <p className="mt-3 text-lg font-medium text-ink/80 md:text-xl">Where every bite feels like a festival.</p>
+
             <p className="mt-4 text-base text-ink/70">
               Hand-folded momos, sizzling chilli paneer, kathi rolls and desi burgers — freshly prepared with love in the heart of Sector 16B. Come for the food, stay for the warmth.
             </p>
@@ -177,7 +183,7 @@ function Home() {
       <section id="about" className="section-pad bg-background">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 md:grid-cols-2 md:px-8">
           <div className="relative">
-            <img src={interior} alt="Momo Magic interior" width={1024} height={1024} loading="lazy" className="w-full rounded-3xl object-cover shadow-[var(--shadow-card)]" />
+            <img src={interior} alt="Desi Chatkare interior" width={1024} height={1024} loading="lazy" className="w-full rounded-3xl object-cover shadow-[var(--shadow-card)]" />
             <div className="absolute -bottom-6 -right-2 rounded-2xl bg-primary px-5 py-3 text-primary-foreground shadow-[var(--shadow-fun)] md:-right-6">
               <div className="text-xs uppercase tracking-widest opacity-80">Owner</div>
               <div className="font-display text-2xl font-extrabold">15+ Years</div>
@@ -189,7 +195,8 @@ function Home() {
               A neighbourhood favourite for <span className="text-primary">chatpata cravings.</span>
             </h2>
             <p className="mt-5 text-lg text-ink/70">
-              Momo Magic started as a small family kitchen with one belief — great food should feel like home. Today, we serve steaming momos, sizzling Indo-Chinese classics and street-style rolls to hundreds of happy families every week.
+              Desi Chatkare started as a small family kitchen with one belief — great food should feel like home. Today, we serve steaming momos, sizzling Indo-Chinese classics and street-style rolls to hundreds of happy families every week.
+
             </p>
             <p className="mt-3 text-lg text-ink/70">
               Every dish is cooked fresh to order in our open kitchen, using real paneer, farm-fresh veggies and our signature masalas — never anything pre-made.
@@ -290,7 +297,7 @@ function Home() {
             <span className="eyebrow">Meet The Chef</span>
             <h2 className="mt-4 font-display text-4xl font-extrabold md:text-5xl">The hands behind <span className="text-primary">every plate.</span></h2>
             <p className="mt-5 text-lg text-ink/70">
-              Chef Rajeev learned his craft in the bustling kitchens of 5-star hotels across Delhi NCR before bringing his passion for Indo-Chinese street food to Momo Magic. His obsession with fresh ingredients and bold flavours shows up on every plate.
+              Chef Rajeev learned his craft in the bustling kitchens of 5-star hotels across Delhi NCR before bringing his passion for Indo-Chinese street food to Desi Chatkare. His obsession with fresh ingredients and bold flavours shows up on every plate.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <div className="rounded-2xl bg-secondary px-5 py-3">
@@ -370,11 +377,12 @@ function Home() {
             <div className="mt-10 rounded-3xl border-2 border-primary bg-background p-8 text-center shadow-[var(--shadow-fun)]">
               <div className="text-5xl">🎉</div>
               <h3 className="mt-3 font-display text-3xl font-extrabold">Table Requested!</h3>
-              <p className="mt-2 text-ink/70">We've received your reservation. To confirm instantly, please dial:</p>
-              <a href={`tel:${PHONE}`} className="mt-6 inline-block rounded-full bg-primary px-8 py-4 font-display text-2xl font-extrabold text-primary-foreground shadow-[var(--shadow-fun)]">
-                📞 {PHONE_DISPLAY}
+              <p className="mt-2 text-ink/70">We've received your reservation. To confirm instantly, please reach us on Instagram:</p>
+              <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-3 rounded-full bg-primary px-8 py-4 font-display text-xl font-extrabold text-primary-foreground shadow-[var(--shadow-fun)]">
+                <img src={LOGO} alt="Desi Chatkare" className="h-10 w-10 rounded-full object-cover" />
+                📸 {INSTAGRAM_HANDLE}
               </a>
-              <p className="mt-4 text-sm text-muted-foreground">Or WhatsApp us — we reply in minutes.</p>
+              <p className="mt-4 text-sm text-muted-foreground">We reply in minutes on Instagram DMs.</p>
             </div>
           ) : (
             <form onSubmit={onReserve} className="mt-10 grid gap-4 rounded-3xl bg-background p-6 shadow-[var(--shadow-card)] md:p-8">
@@ -407,10 +415,11 @@ function Home() {
                 Reserve Your Table
               </button>
               <p className="text-center text-sm text-muted-foreground">
-                Prefer to call? Dial <a href={`tel:${PHONE}`} className="font-bold text-primary">{PHONE_DISPLAY}</a>
+                Prefer to DM? Reach us on <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="font-bold text-primary">{INSTAGRAM_HANDLE}</a>
               </p>
             </form>
           )}
+
         </div>
       </section>
 
@@ -426,21 +435,21 @@ function Home() {
               <h3 className="font-display text-2xl font-bold">📍 Address</h3>
               <p className="mt-2 text-ink/80">{ADDRESS}</p>
 
-              <h3 className="mt-6 font-display text-2xl font-bold">📞 Phone</h3>
-              <p className="mt-2 text-ink/80">{PHONE_DISPLAY}</p>
+              <h3 className="mt-6 font-display text-2xl font-bold">📸 Instagram</h3>
+              <p className="mt-2 text-ink/80"><a href={INSTAGRAM} target="_blank" rel="noreferrer" className="font-bold text-primary hover:underline">{INSTAGRAM_HANDLE}</a></p>
 
               <h3 className="mt-6 font-display text-2xl font-bold">🕚 Opening Hours</h3>
               <p className="mt-2 text-ink/80">Monday – Sunday · 12:00 PM to 11:00 PM</p>
 
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href={`tel:${PHONE}`} className="rounded-full bg-primary px-5 py-3 text-sm font-bold text-primary-foreground shadow-[var(--shadow-fun)]">📞 Call Now</a>
+                <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="rounded-full bg-primary px-5 py-3 text-sm font-bold text-primary-foreground shadow-[var(--shadow-fun)]">📸 Follow on Instagram</a>
                 <a href={MAPS_URL} target="_blank" rel="noreferrer" className="rounded-full border-2 border-ink px-5 py-3 text-sm font-bold text-ink transition hover:bg-ink hover:text-background">🧭 Directions</a>
-                <a href={`https://wa.me/${WA}`} target="_blank" rel="noreferrer" className="rounded-full bg-[oklch(0.7_0.17_150)] px-5 py-3 text-sm font-bold text-white shadow-[var(--shadow-card)]">💬 WhatsApp</a>
               </div>
             </div>
             <div className="overflow-hidden rounded-3xl shadow-[var(--shadow-card)]">
               <iframe
-                title="Momo Magic location"
+                title="Desi Chatkare location"
+
                 src={`https://maps.google.com/maps?q=${encodeURIComponent(ADDRESS)}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
                 className="h-full min-h-[380px] w-full border-0"
                 loading="lazy"
@@ -463,7 +472,7 @@ function Home() {
               </div>
               <div className="overflow-hidden rounded-2xl">
                 <iframe
-                  title="Momo Magic map"
+                  title="Desi Chatkare map"
                   src={`https://maps.google.com/maps?q=${encodeURIComponent(ADDRESS)}&t=&z=16&ie=UTF8&iwloc=&output=embed`}
                   className="h-[300px] w-full border-0"
                   loading="lazy"
@@ -479,15 +488,14 @@ function Home() {
         <div className="mx-auto grid max-w-7xl gap-8 px-4 py-14 md:grid-cols-4 md:px-8">
           <div>
             <div className="flex items-center gap-2">
-              <span className="grid h-10 w-10 place-items-center rounded-full bg-secondary text-2xl">🥟</span>
-              <span className="font-display text-xl font-extrabold">Momo Magic</span>
+              <img src={LOGO} alt="Desi Chatkare" className="h-10 w-10 rounded-full object-cover" />
+              <span className="font-display text-xl font-extrabold">Desi Chatkare</span>
             </div>
             <p className="mt-3 text-sm opacity-80">Where every bite feels like a festival.</p>
             <div className="mt-4 flex gap-2 text-lg">
-              <a href="#" aria-label="Instagram" className="grid h-9 w-9 place-items-center rounded-full bg-white/15 hover:bg-white/25">📸</a>
-              <a href="#" aria-label="Facebook" className="grid h-9 w-9 place-items-center rounded-full bg-white/15 hover:bg-white/25">👍</a>
-              <a href={`https://wa.me/${WA}`} aria-label="WhatsApp" className="grid h-9 w-9 place-items-center rounded-full bg-white/15 hover:bg-white/25">💬</a>
+              <a href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Instagram" className="grid h-9 w-9 place-items-center rounded-full bg-white/15 hover:bg-white/25">📸</a>
             </div>
+            <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="mt-3 inline-block text-sm font-semibold opacity-90 hover:opacity-100 hover:underline">{INSTAGRAM_HANDLE}</a>
           </div>
           <div>
             <h4 className="font-display text-lg font-bold">Quick Links</h4>
@@ -502,16 +510,17 @@ function Home() {
           <div>
             <h4 className="font-display text-lg font-bold">Contact</h4>
             <p className="mt-3 text-sm opacity-90">{ADDRESS}</p>
-            <p className="mt-2 text-sm opacity-90">📞 {PHONE_DISPLAY}</p>
+            <p className="mt-2 text-sm opacity-90">📸 <a href={INSTAGRAM} target="_blank" rel="noreferrer" className="hover:underline">{INSTAGRAM_HANDLE}</a></p>
           </div>
         </div>
         <div className="border-t border-white/20 py-4 text-center text-xs opacity-80">
-          © {new Date().getFullYear()} Momo Magic. All rights reserved.
+          © {new Date().getFullYear()} Desi Chatkare. All rights reserved.
         </div>
       </footer>
 
-      {/* Persistent mobile call button */}
-      <a href={`tel:${PHONE}`} className="fixed bottom-5 right-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-primary text-2xl text-primary-foreground shadow-[var(--shadow-fun)] md:hidden">📞</a>
+      {/* Persistent mobile Instagram button */}
+      <a href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Instagram" className="fixed bottom-5 right-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-primary text-2xl text-primary-foreground shadow-[var(--shadow-fun)] md:hidden">📸</a>
+
     </div>
   );
 }
